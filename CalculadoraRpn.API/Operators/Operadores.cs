@@ -1,5 +1,6 @@
 namespace CalculadoraRpn.API.Operadores;
 
+
 public class Suma : OperadorBase
 {
     public Suma() : base("+", "Suma") { }

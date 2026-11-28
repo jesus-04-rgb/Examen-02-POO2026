@@ -1,4 +1,4 @@
-namespace RpnApi.Operadores;
+namespace CalculadoraRpn.API.Operadores;
 
 public interface IOperador
 {
