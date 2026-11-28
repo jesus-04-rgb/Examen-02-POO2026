@@ -1,6 +1,5 @@
-namespace CalculadoraRpn.API.Services;
 using CalculadoraRpn.API.Operadores;
-
+namespace CalculadoraRpn.API.Services;
 
 public interface IRpnService
 {
